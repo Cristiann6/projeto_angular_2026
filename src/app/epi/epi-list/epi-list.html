@@ -22,5 +22,16 @@
         </li>
 
     </ul>
-    <button class="btn btn-primary">Comprar</button>
+    <button class="btn btn-outline-success">Comprar</button>
+    <a routerLink="/epi/detalhe" class="btn btn-outline-primary">
+
+        Ver detalhes
+    
+      </a>
+
+      <a [routerLink]="['/epi/detalhe']" [queryParams]="{ id: 1 }" class="btn  btn-outline-secondary">​
+
+        Enviar ID​
+      
+       </a>
 </section>
